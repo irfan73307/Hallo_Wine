@@ -1,0 +1,122 @@
+[
+  {
+    "id": "p-001",
+    "name": "Linen Throw",
+    "price": 128.0,
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1580301762395-83dc2b1e9d84?w=600&q=70",
+    "category": "Home",
+    "description": "Stonewashed European flax, softened with every wash.",
+    "inStock": true
+  },
+  {
+    "id": "p-002",
+    "name": "Brass Reading Lamp",
+    "price": 245.0,
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600&q=70",
+    "category": "Lighting",
+    "description": "Unlacquered brass that patinas slowly toward amber.",
+    "inStock": true
+  },
+  {
+    "id": "p-003",
+    "name": "Ceramic Carafe",
+    "price": 64.0,
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=600&q=70",
+    "category": "Tableware",
+    "description": "Thrown by hand; no two shoulders sit quite alike.",
+    "inStock": true
+  },
+  {
+    "id": "p-004",
+    "name": "Walnut Serving Board",
+    "price": 92.0,
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1594226801341-42d0b7c46a2a?w=600&q=70",
+    "category": "Tableware",
+    "description": "Single slab, oiled edge, cut from a felled orchard tree.",
+    "inStock": false
+  },
+  {
+    "id": "p-005",
+    "name": "Wool Field Blanket, Undyed, Woven on a Nineteenth-Century Dobby Loom in the Scottish Borders",
+    "price": 310.0,
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1615529182904-14819c35db37?w=600&q=70",
+    "category": "Home",
+    "description": "Deliberate edge case: a product name long enough to break a naive card layout.",
+    "inStock": true
+  },
+  {
+    "id": "p-006",
+    "name": "Ink Study, No. 4",
+    "price": 180.0,
+    "currency": "USD",
+    "image": "",
+    "category": "Art",
+    "description": "Deliberate edge case: this record has no image and must not break the grid.",
+    "inStock": true
+  },
+  {
+    "id": "p-007",
+    "name": "Archival Print Set",
+    "price": null,
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=600&q=70",
+    "category": "Art",
+    "description": "Deliberate edge case: price is absent and must render as an em dash, never NaN.",
+    "inStock": true
+  },
+  {
+    "id": "p-008",
+    "name": "Olive Wood Spoon",
+    "price": 28.0,
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1590794056226-79ef3a8147e1?w=600&q=70",
+    "category": "Tableware",
+    "description": "Close-grained, finished to a low sheen.",
+    "inStock": true
+  },
+  {
+    "id": "p-009",
+    "name": "Stoneware Vase",
+    "price": 96.0,
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=600&q=70",
+    "category": "Home",
+    "description": "Matte glaze pooling toward oatmeal at the foot.",
+    "inStock": true
+  },
+  {
+    "id": "p-010",
+    "name": "Glass Pendant Shade",
+    "price": 156.0,
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?w=600&q=70",
+    "category": "Lighting",
+    "description": "Mouth-blown, faintly seeded, throws a soft edge.",
+    "inStock": true
+  },
+  {
+    "id": "p-011",
+    "name": "Cotton Café Curtain",
+    "price": 74.0,
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1616627561950-9f746e330187?w=600&q=70",
+    "category": "Home",
+    "description": "Loose weave; filters light without blocking it.",
+    "inStock": true
+  },
+  {
+    "id": "p-012",
+    "name": "Marble Pastry Slab",
+    "price": 138.0,
+    "currency": "USD",
+    "image": "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=600&q=70",
+    "category": "Tableware",
+    "description": "Stays cool under the heel of your hand.",
+    "inStock": true
+  }
+]
